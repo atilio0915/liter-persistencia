@@ -1,4 +1,4 @@
-package com.example.literAlura.model;
+package com.example.literAlura.dto;
 
 import com.fasterxml.jackson.annotation.JsonAlias;
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
